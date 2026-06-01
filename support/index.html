@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Support — Vela</title>
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="apple-touch-icon" href="../assets/icon.png">
+<meta name="theme-color" content="#2D7B7B">
+<style>
+  :root {
+    --bg: #F4F1EC;
+    --surface: #FFFFFF;
+    --teal: #2D7B7B;
+    --teal-light: #E8F4F4;
+    --text: #2C2825;
+    --text-secondary: #6B6259;
+    --border: #DDD9D2;
+    --radius: 12px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, "SF Pro Text", Helvetica, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    font-size: 16px;
+    line-height: 1.6;
+    padding: 24px 20px 60px;
+    max-width: 680px;
+    margin: 0 auto;
+  }
+  nav {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 28px;
+    font-size: 15px;
+  }
+  nav .brand { font-weight: 600; color: var(--text); margin-right: auto; }
+  nav a { color: var(--teal); text-decoration: none; }
+  nav a.active { font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  header { margin-bottom: 32px; }
+  .logo-mark {
+    display: inline-block;
+    width: 64px; height: 64px;
+    border-radius: 15px;
+    margin-bottom: 12px;
+    box-shadow: 0 6px 18px rgba(45, 123, 123, 0.20);
+  }
+  h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 28px;
+    font-weight: 600;
+    color: var(--text);
+    margin-bottom: 4px;
+  }
+  .tagline {
+    font-size: 15px;
+    color: var(--text-secondary);
+    margin-bottom: 20px;
+  }
+  h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--teal);
+    margin: 28px 0 10px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid var(--border);
+  }
+  p { margin-bottom: 12px; color: var(--text); }
+  ul, ol { margin: 8px 0 12px 20px; }
+  li { margin-bottom: 6px; color: var(--text); }
+  .card {
+    background: var(--surface);
+    border-radius: var(--radius);
+    padding: 16px 20px;
+    margin: 12px 0;
+    border: 1px solid var(--border);
+  }
+  a { color: var(--teal); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  footer {
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+    font-size: 13px;
+    color: var(--text-secondary);
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+<nav>
+  <span class="brand">Vela</span>
+  <a href="../privacy/">Privacy</a>
+  <a href="../support/" class="active">Support</a>
+</nav>
+
+<header>
+  <img class="logo-mark" src="../assets/icon.png" alt="Vela app icon — a sailboat">
+  <h1>Support</h1>
+  <p class="tagline">Need help with Vela? Start here.</p>
+</header>
+
+<h2>Contact</h2>
+<div class="card">
+  <p>Email <a href="mailto:canacar192@icloud.com">canacar192@icloud.com</a> for help, bug reports, subscription questions, or privacy questions.</p>
+  <p>Please include your device model, iOS version, what you expected to happen, what happened instead, and a screenshot or screen recording when it helps explain the issue. <strong>Do not send sensitive personal health information</strong> — we don't need it to help you.</p>
+</div>
+
+<h2>Your Data &amp; Privacy</h2>
+<p>Vela is local-first and does not require an account. Your symptom logs, mood, energy, and notes stay on your device. To remove everything, open <strong>Vela → Settings → Delete all my data</strong>. Full details are in the <a href="../privacy/">Privacy Policy</a>.</p>
+
+<h2>Apple Health</h2>
+<p>Vela can read <strong>Sleep Analysis</strong> and <strong>Menstrual Flow</strong> from Apple Health (read-only) to pre-fill entries. If imported data doesn't appear:</p>
+<ul>
+  <li>Open Vela → <strong>Settings</strong> and confirm <strong>Import from Apple Health</strong> is on.</li>
+  <li>Open iOS <strong>Settings → Privacy &amp; Security → Health → Vela</strong> and confirm the categories are enabled.</li>
+</ul>
+<p>Vela never writes to Apple Health and never sends Health data off your device.</p>
+
+<h2>Reminders</h2>
+<p>Vela reminders are optional local notifications. If reminders don't appear:</p>
+<ol>
+  <li>Open Vela → <strong>Settings → Reminders</strong> and check your daily and appointment reminder settings.</li>
+  <li>Open iOS <strong>Settings → Notifications → Vela</strong> and confirm notifications are allowed.</li>
+</ol>
+
+<h2>Subscriptions</h2>
+<p>Vela Premium purchases and subscriptions are handled by Apple through the App Store. For billing, renewal, cancellation, or refund questions, use Apple's App Store subscription and purchase support tools first. Vela can help investigate app behaviour, but it cannot access your payment card details.</p>
+<p>To restore a previous purchase: open Vela → <strong>Settings → Restore purchases</strong>.</p>
+
+<h2>Medical Disclaimer</h2>
+<p>Vela is a personal tracking tool and is not a medical device. It does not diagnose, treat, or provide medical advice. Always consult a qualified healthcare professional about your symptoms.</p>
+
+<footer>
+  <p>Vela · © 2025 · <a href="../privacy/">Privacy</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use (Apple EULA)</a></p>
+</footer>
+</body>
+</html>

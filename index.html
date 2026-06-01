@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vela</title>
+<link rel="icon" type="image/png" href="./assets/favicon.png">
+<link rel="apple-touch-icon" href="./assets/icon.png">
+<meta name="theme-color" content="#2D7B7B">
+<style>
+  :root {
+    --bg: #F4F1EC;
+    --teal: #2D7B7B;
+    --text: #2C2825;
+    --text-secondary: #6B6259;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, "SF Pro Text", Helvetica, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 20px;
+  }
+  .logo-mark {
+    width: 96px; height: 96px;
+    border-radius: 22px;
+    margin-bottom: 20px;
+    box-shadow: 0 8px 24px rgba(45, 123, 123, 0.22);
+  }
+  h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 34px;
+    font-weight: 600;
+    margin-bottom: 8px;
+  }
+  p { color: var(--text-secondary); font-size: 16px; margin-bottom: 28px; max-width: 420px; }
+  .links { display: flex; gap: 14px; }
+  .links a {
+    color: #fff;
+    background: var(--teal);
+    text-decoration: none;
+    padding: 12px 22px;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 500;
+  }
+  .links a.secondary { background: transparent; color: var(--teal); border: 1px solid var(--teal); }
+</style>
+</head>
+<body>
+  <img class="logo-mark" src="./assets/icon.png" alt="Vela app icon — a sailboat">
+  <h1>Vela</h1>
+  <p>Privacy-first symptom &amp; wellbeing tracking. Your health data stays on your device.</p>
+  <div class="links">
+    <a href="./privacy/">Privacy Policy</a>
+    <a href="./support/" class="secondary">Support</a>
+  </div>
+</body>
+</html>

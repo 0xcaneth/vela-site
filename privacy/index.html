@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — Vela</title>
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="apple-touch-icon" href="../assets/icon.png">
+<meta name="theme-color" content="#2D7B7B">
+<style>
+  :root {
+    --bg: #F4F1EC;
+    --surface: #FFFFFF;
+    --teal: #2D7B7B;
+    --teal-light: #E8F4F4;
+    --text: #2C2825;
+    --text-secondary: #6B6259;
+    --border: #DDD9D2;
+    --radius: 12px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, "SF Pro Text", Helvetica, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    font-size: 16px;
+    line-height: 1.6;
+    padding: 24px 20px 60px;
+    max-width: 680px;
+    margin: 0 auto;
+  }
+  nav {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 28px;
+    font-size: 15px;
+  }
+  nav .brand { font-weight: 600; color: var(--text); margin-right: auto; }
+  nav a { color: var(--teal); text-decoration: none; }
+  nav a.active { font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  header { margin-bottom: 32px; }
+  .logo-mark {
+    display: inline-block;
+    width: 64px; height: 64px;
+    border-radius: 15px;
+    margin-bottom: 12px;
+    box-shadow: 0 6px 18px rgba(45, 123, 123, 0.20);
+  }
+  h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 28px;
+    font-weight: 600;
+    color: var(--text);
+    margin-bottom: 4px;
+  }
+  .effective-date {
+    font-size: 13px;
+    color: var(--text-secondary);
+    margin-bottom: 20px;
+  }
+  .intro {
+    background: var(--teal-light);
+    border-left: 3px solid var(--teal);
+    border-radius: 0 var(--radius) var(--radius) 0;
+    padding: 16px 20px;
+    margin-bottom: 32px;
+    font-size: 15px;
+    color: var(--text);
+  }
+  h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--teal);
+    margin: 28px 0 10px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid var(--border);
+  }
+  h3 {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--text);
+    margin: 16px 0 6px;
+  }
+  p { margin-bottom: 12px; color: var(--text); }
+  ul { margin: 8px 0 12px 20px; }
+  li { margin-bottom: 6px; color: var(--text); }
+  .card {
+    background: var(--surface);
+    border-radius: var(--radius);
+    padding: 16px 20px;
+    margin: 12px 0;
+    border: 1px solid var(--border);
+  }
+  .highlight {
+    background: var(--teal-light);
+    border-radius: 8px;
+    padding: 12px 16px;
+    margin: 12px 0;
+    font-size: 14px;
+  }
+  a { color: var(--teal); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  footer {
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+    font-size: 13px;
+    color: var(--text-secondary);
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+<nav>
+  <span class="brand">Vela</span>
+  <a href="../privacy/" class="active">Privacy</a>
+  <a href="../support/">Support</a>
+</nav>
+
+<header>
+  <img class="logo-mark" src="../assets/icon.png" alt="Vela app icon — a sailboat">
+  <h1>Privacy Policy</h1>
+  <p class="effective-date">Effective: 1 June 2025 · Last updated: 1 June 2025</p>
+</header>
+
+<div class="intro">
+  <strong>Vela is built privacy-first.</strong> Your health data stays on your device. We have no servers, no accounts, and no ability to read your symptoms — even if we wanted to.
+</div>
+
+<h2>1. What Vela Collects</h2>
+
+<h3>Symptom &amp; Daily Logs (On-Device Only)</h3>
+<p>When you log symptoms, mood, energy, triggers, cycle information, and notes, that data is stored exclusively in your device's local SwiftData database. It does not leave your device except as described in Section 3 (iCloud Backup).</p>
+
+<div class="card">
+  <strong>Data stored locally:</strong>
+  <ul>
+    <li>Symptom types and severity ratings you log</li>
+    <li>Mood and energy scores</li>
+    <li>Trigger check-ins (alcohol, stress, sleep, diet)</li>
+    <li>Cycle / menstrual flow notes</li>
+    <li>Free-text journal entries</li>
+    <li>App preferences and reminder settings</li>
+  </ul>
+</div>
+
+<h3>Apple HealthKit (Read-Only, On-Device Only)</h3>
+<p>If you grant permission, Vela reads two categories of data from Apple Health:</p>
+<ul>
+  <li><strong>Sleep Analysis</strong> — to pre-fill your nightly sleep entry</li>
+  <li><strong>Menstrual Flow</strong> — to surface cycle context in your logs</li>
+</ul>
+<div class="highlight">
+  HealthKit data is read directly on your device. Vela never writes to Apple Health and never transmits HealthKit data off your device — not to iCloud, not to any server, not anywhere.
+</div>
+<p>You can revoke HealthKit access at any time in <strong>Settings → Privacy &amp; Security → Health → Vela</strong>.</p>
+
+<h2>2. What Vela Does NOT Collect</h2>
+
+<div class="card">
+  <ul>
+    <li>No account, email address, or personal identifier</li>
+    <li>No advertising identifiers (IDFA or equivalent)</li>
+    <li>No analytics or crash-reporting SDKs that transmit health data</li>
+    <li>No behavioural or usage analytics sent to any third party</li>
+    <li>No location data</li>
+    <li>No biometric data beyond what HealthKit provides (read-only)</li>
+  </ul>
+</div>
+
+<h2>3. iCloud Backup (Optional)</h2>
+<p>Vela can optionally sync your logs to your personal iCloud private database using Apple's CloudKit. This backup is:</p>
+<ul>
+  <li>Encrypted end-to-end by Apple and accessible only by you</li>
+  <li>Governed by Apple's iCloud Privacy Policy, not ours</li>
+  <li>Controlled entirely by you — disable it in <strong>Vela → Settings → iCloud Backup</strong></li>
+</ul>
+<p>We have no ability to access data stored in your private CloudKit container.</p>
+<p><em>Note: iCloud Backup is being removed in a future Vela release. When it is removed, your data will remain on-device only.</em></p>
+
+<h2>4. Subscription &amp; Purchases (RevenueCat)</h2>
+<p>Vela uses <strong>RevenueCat</strong> to manage in-app subscriptions. RevenueCat receives:</p>
+<ul>
+  <li>A pseudonymous device identifier (RevenueCat's own generated ID, not your Apple ID)</li>
+  <li>Transaction metadata from App Store (purchase date, product ID, renewal status)</li>
+  <li>App version and device platform</li>
+</ul>
+<p>RevenueCat does <strong>not</strong> receive any symptom logs, HealthKit data, or identifiable personal information. RevenueCat's privacy policy is available at <a href="https://www.revenuecat.com/privacy">revenuecat.com/privacy</a>.</p>
+<p>All billing is processed by Apple. Vela never sees your payment card details.</p>
+
+<h2>5. Data Deletion</h2>
+<p>To delete all your Vela data:</p>
+<ol style="margin: 8px 0 12px 20px;">
+  <li>Open Vela → <strong>Settings</strong></li>
+  <li>Tap <strong>Delete All Data</strong></li>
+  <li>Confirm the deletion</li>
+</ol>
+<p>This permanently removes all logs and preferences from your device. If iCloud Backup is enabled, the CloudKit data is also deleted. This action cannot be undone.</p>
+<p>Deleting the app from your device also removes all local data. If iCloud Backup was enabled, you may also need to delete the CloudKit data via <strong>Settings → [your name] → iCloud → Manage Storage</strong>.</p>
+
+<h2>6. Children's Privacy</h2>
+<p>Vela is intended for adults (18+). We do not knowingly collect any information from children under 13. If you believe a child has used the app, please delete the app data as described above.</p>
+
+<h2>7. GDPR / CCPA Rights</h2>
+<p>Because Vela stores all data locally on your device and does not transmit personal data to our servers, standard data subject requests (access, portability, erasure) are handled entirely by you through the app's built-in controls described above.</p>
+<p>For questions about RevenueCat's data handling under GDPR or CCPA, please refer to RevenueCat's privacy policy or contact them directly.</p>
+
+<h2>8. Changes to This Policy</h2>
+<p>If we make material changes to this Privacy Policy, we will update the "Last updated" date above and may notify you via an in-app message. Continued use of the app after changes constitutes acceptance of the updated policy.</p>
+
+<h2>9. Contact</h2>
+<p>Privacy questions: <a href="mailto:canacar192@icloud.com">canacar192@icloud.com</a></p>
+
+<footer>
+  <p>Vela · © 2025 · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use (Apple EULA)</a> · <a href="../support/">Support</a></p>
+</footer>
+</body>
+</html>
